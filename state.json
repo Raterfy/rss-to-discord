@@ -1,17 +1,5 @@
 {
   "posted": [
-    "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
-    "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
-    "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
-    "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
-    "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
-    "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
-    "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
-    "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-    "112469 at https://www.eff.org",
-    "112500 at https://www.eff.org",
-    "112503 at https://www.eff.org",
-    "112539 at https://www.eff.org",
     "112541 at https://www.eff.org",
     "112543 at https://www.eff.org",
     "112570 at https://www.eff.org",
@@ -499,8 +487,20 @@
     "https://projectdiscovery.io/blog/red-teaming-cloud-infrastructure-with-neo",
     "https://projectdiscovery.io/blog/continuous-pr-security-review",
     "https://projectdiscovery.io/blog/oh-my-rogue-agent",
-    "https://projectdiscovery.io/blog/a-9-5m-install-vs-code-extension-one-markdown-file-and-a-supply-chain-foothold"
+    "https://projectdiscovery.io/blog/a-9-5m-install-vs-code-extension-one-markdown-file-and-a-supply-chain-foothold",
+    "bonjour-la-fuite:Gironde Numérique-2026-12-04",
+    "bonjour-la-fuite:Avatacar-2026-12-06",
+    "https://korben.info/wsa-next-android-15-windows-11.html",
+    "https://korben.info/weight2shell-backdoor-poids-ia.html",
+    "https://korben.info/portal-2-code-source-fuite.html",
+    "https://korben.info/application-korben-ios-android.html",
+    "https://korben.info/chine-export-robotique-actionneurs.html",
+    "https://korben.info/left-4-dead-2-code-source-fuite.html",
+    "https://korben.info/routeur-5g-occasion-porte-derobee-tailscale.html",
+    "https://korben.info/opend2k-dune-2000.html",
+    "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+    "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
   ],
   "first_run_done": false,
-  "last_run": "2026-12-06T05:41:42.583981+00:00"
+  "last_run": "2026-12-06T15:11:11.824091+00:00"
 }
