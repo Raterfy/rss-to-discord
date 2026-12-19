@@ -1,19 +1,5 @@
 {
   "posted": [
-    "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-    "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-    "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-    "https://next.ink/?post_type=brief_article&p=274306",
-    "https://krebsonsecurity.com/?p=74548",
-    "https://krebsonsecurity.com/?p=74619",
-    "https://krebsonsecurity.com/?p=74550",
-    "https://krebsonsecurity.com/?p=74672",
-    "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
-    "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
-    "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
-    "splitting-the-email-atom",
-    "gotta-cache-em-all",
-    "introducing-the-url-validation-bypass-cheat-sheet",
     "concealing-payloads-in-url-credentials",
     "new-crazy-payloads-in-the-url-validation-bypass-cheat-sheet",
     "bypassing-wafs-with-the-phantom-version-cookie",
@@ -499,8 +485,22 @@
     "https://www.schneier.com/?p=73063",
     "https://www.schneier.com/?p=73156",
     "https://arstechnica.com/ai/2026/04/uk-govs-mythos-ai-tests-help-separate-cybersecurity-threat-from-hype/",
-    "https://arstechnica.com/security/2026/09/muse-metas-extraordinarily-privileged-ai-assistant-has-a-serious-0-day/"
+    "https://arstechnica.com/security/2026/09/muse-metas-extraordinarily-privileged-ai-assistant-has-a-serious-0-day/",
+    "https://korben.info/meta-seeder-annas-archive.html",
+    "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+    "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+    "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+    "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+    "112552 at https://www.eff.org",
+    "112565 at https://www.eff.org",
+    "112578 at https://www.eff.org",
+    "112579 at https://www.eff.org",
+    "112607 at https://www.eff.org",
+    "112605 at https://www.eff.org",
+    "112603 at https://www.eff.org",
+    "112635 at https://www.eff.org",
+    "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
   ],
   "first_run_done": false,
-  "last_run": "2026-12-19T16:29:16.486242+00:00"
+  "last_run": "2026-12-19T20:51:25.400479+00:00"
 }
