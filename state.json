@@ -1,18 +1,5 @@
 {
   "posted": [
-    "bypassing-character-blocklists-with-unicode-overflows",
-    "top-10-web-hacking-techniques-of-2024",
-    "shadow-repeater-ai-enhanced-manual-testing",
-    "saml-roulette-the-hacker-always-wins",
-    "document-my-pentest",
-    "drag-and-pwnd-leverage-ascii-characters-to-exploit-vs-code",
-    "repeater-strike-manual-testing-amplified",
-    "http1-must-die",
-    "how-to-distinguish-http-pipelining-from-request-smuggling",
-    "inline-style-exfiltration",
-    "whats-in-a-tag-name-javascript-apparently",
-    "smashing-the-token-limit",
-    "achieving-the-impossible-xss-in-innerhtml-without-equals",
     "https://www.intigriti.com/blog/news/reconnaissance-unleashed-meet-crowdrecon",
     "https://www.intigriti.com/blog/business-insights/how-ai-has-changed-the-way-i-think-build-and-work",
     "https://www.intigriti.com/blog/business-insights/how-ai-changed-my-day-as-a-qa-engineer",
@@ -499,8 +486,21 @@
     "https://korben.info/bield-tableau-de-bord-tailscale.html",
     "https://korben.info/google-code-graph-agents-tokens.html",
     "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-    "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans"
+    "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+    "bonjour-la-fuite:Meet5-2026-12-20",
+    "bonjour-la-fuite:Pour la science-2026-12-18",
+    "bonjour-la-fuite:Maison Thiriet-2026-11-15",
+    "https://korben.info/yuris-revenge-code-source-reconstruit.html",
+    "https://korben.info/capteur-aliments-avaries.html",
+    "https://korben.info/now/#edito-20261220T192522Z",
+    "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
+    "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
+    "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
+    "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
+    "https://arstechnica.com/security/2026/07/microsoft-unveils-ai-security-tools-it-says-outperform-competing-platforms/",
+    "top-10-web-hacking-techniques-of-2024-nominations-open",
+    "stealing-httponly-cookies-with-the-cookie-sandwich-technique"
   ],
   "first_run_done": false,
-  "last_run": "2026-12-20T16:47:07.217322+00:00"
+  "last_run": "2026-12-20T21:03:19.485323+00:00"
 }
