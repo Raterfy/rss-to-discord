@@ -1,16 +1,5 @@
 {
   "posted": [
-    "concealing-payloads-in-url-credentials",
-    "new-crazy-payloads-in-the-url-validation-bypass-cheat-sheet",
-    "bypassing-wafs-with-the-phantom-version-cookie",
-    "https://www.intigriti.com/blog/news/php2shell",
-    "https://www.intigriti.com/blog/business-insights/what-artex-tells-us-about-ai-driven-attacks",
-    "https://projectzero.google/2026/03/mutational-grammar-fuzzing",
-    "https://korben.info/gta-vi-acteurs-secret-manni-perez.html",
-    "https://korben.info/openllm-france-luciole-llm.html",
-    "https://korben.info/hdcp-2-cles-privees-firmwares-ecrans.html",
-    "https://korben.info/github-incident-mai-depots-internes.html",
-    "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
     "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
     "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
     "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
@@ -499,8 +488,19 @@
     "112605 at https://www.eff.org",
     "112603 at https://www.eff.org",
     "112635 at https://www.eff.org",
-    "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+    "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+    "bonjour-la-fuite:Rolex-2026-12-19",
+    "bonjour-la-fuite:La Clusaz-2026-12-01",
+    "https://next.ink/?post_type=brief_article&p=274306",
+    "https://krebsonsecurity.com/?p=74548",
+    "https://krebsonsecurity.com/?p=74619",
+    "https://krebsonsecurity.com/?p=74550",
+    "https://krebsonsecurity.com/?p=74672",
+    "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+    "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+    "gotta-cache-em-all",
+    "introducing-the-url-validation-bypass-cheat-sheet"
   ],
   "first_run_done": false,
-  "last_run": "2026-12-19T20:51:25.400479+00:00"
+  "last_run": "2026-12-20T03:33:30.170059+00:00"
 }
