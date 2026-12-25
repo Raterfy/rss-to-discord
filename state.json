@@ -1,15 +1,5 @@
 {
   "posted": [
-    "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-    "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-    "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-    "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-    "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-    "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-    "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-    "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-    "112638 at https://www.eff.org",
-    "112640 at https://www.eff.org",
     "112643 at https://www.eff.org",
     "https://www.technologyreview.com/?p=1151371",
     "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
@@ -499,8 +489,18 @@
     "6a4418a8af74350001707638",
     "6aba3d3b2e399c0001db9902",
     "6ac86bf724ecd40001ba63e1",
-    "https://projectzero.google/2026/05/pixel-10"
+    "https://projectzero.google/2026/05/pixel-10",
+    "https://korben.info/apple-premiers-bureaux-3d.html",
+    "https://korben.info/openai-gpt-6-2-cyber-binaires.html",
+    "https://korben.info/easter-egg-windows-nt4-pilote-avi.html",
+    "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+    "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+    "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+    "112652 at https://www.eff.org",
+    "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+    "https://www.schneier.com/?p=73176",
+    "https://projectzero.google/2026/12/ubiquitous-binary-zip"
   ],
   "first_run_done": false,
-  "last_run": "2026-12-25T13:00:23.658845+00:00"
+  "last_run": "2026-12-25T22:27:31.444674+00:00"
 }
